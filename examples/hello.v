@@ -1,19 +1,10 @@
-class Person {
+x := 10
 
-    name := ""
+if(x > 5){
 
-    age := 0
+    say("BIG")
 
-    func init(name, age) {
+}else{
 
-        self.name := name
-
-        self.age := age
-    }
+    say("SMALL")
 }
-
-person := Person("Vara", 19)
-
-say(person)
-say(person.name)
-say(person.age)

@@ -1,27 +1,39 @@
 from lexer import tokenize
 from parser import parse
-from runtime import execute
+
+from compiler import Compiler
+from vm import VM
 
 
 def run_file(filename):
 
-    with open(filename, "r") as file:
-        source = file.read()
-
-    print("\nSOURCE CODE:")
-    print(source)
+    with open(filename) as f:
+        source = f.read()
 
     tokens = tokenize(source)
 
-    print("\nTOKENS:")
-    print(tokens)
-
     ast = parse(tokens)
 
-    print("\nAST:")
-    print(ast)
+    compiler = Compiler()
 
-    print("\nOUTPUT:")
-    execute(ast)
+    bytecode = compiler.compile(ast)
 
-run_file("examples/hello.v")
+    print("\nBYTECODE:\n")
+
+    for i, instruction in enumerate(bytecode):
+
+        print(
+            i,
+            instruction
+        )
+
+    print("\nOUTPUT:\n")
+
+    vm = VM()
+
+    vm.run(bytecode)
+
+
+run_file(
+    "examples/hello.v"
+)
