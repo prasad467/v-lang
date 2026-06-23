@@ -1,0 +1,318 @@
+# V Language Specification
+
+## Philosophy
+
+V is a dynamic, procedural programming language inspired by the simplicity of Python and the structure of C.
+
+Features:
+
+* Dynamic typing
+* Curly brace blocks
+* Simple syntax
+* Beginner friendly
+* Fast interpreter architecture
+* Future compiler support
+
+---
+
+# Variables
+
+Declaration:
+
+```v
+name := "Vara"
+
+age := 18
+```
+
+Usage:
+
+```v
+say(name)
+say(age)
+```
+
+---
+
+# Data Types
+
+## String
+
+```v
+name := "Vara"
+```
+
+## Number
+
+```v
+age := 18
+
+price := 99
+```
+
+## Boolean (Future)
+
+```v
+active := true
+```
+
+---
+
+# Output
+
+```v
+say("Hello")
+```
+
+```v
+say(name)
+```
+
+```v
+say(age)
+```
+
+---
+
+# Input
+
+```v
+name := ask("Enter your name: ")
+```
+
+---
+
+# Arithmetic
+
+Addition:
+
+```v
+say(10 + 20)
+```
+
+Variables:
+
+```v
+x := 10
+y := 20
+
+say(x + y)
+```
+
+Operators:
+
+```v
++
+-
+*
+/
+```
+
+---
+
+# Comparisons
+
+```v
+==
+!=
+>
+<
+>=
+<=
+```
+
+Examples:
+
+```v
+age >= 18
+```
+
+```v
+score == 100
+```
+
+---
+
+# If Statement
+
+```v
+age := 18
+
+if (age >= 18) {
+    say("Adult")
+}
+```
+
+---
+
+# Else Statement
+
+```v
+if (age >= 18) {
+    say("Adult")
+}
+else {
+    say("Minor")
+}
+```
+
+---
+
+# Repeat Loop
+
+Repeat fixed number of times:
+
+```v
+repeat(5) {
+    say("Hello")
+}
+```
+
+---
+
+# Functions
+
+Declaration:
+
+```v
+func greet(name) {
+    say("Hello")
+    say(name)
+}
+```
+
+Call:
+
+```v
+greet("Vara")
+```
+
+---
+
+# Return
+
+```v
+func add(a, b) {
+    return a + b
+}
+```
+
+Usage:
+
+```v
+result := add(10, 20)
+
+say(result)
+```
+
+---
+
+# Main Function
+
+```v
+main() {
+
+    say("Welcome")
+
+}
+```
+
+---
+
+# Comments
+
+Single line:
+
+```v
+// this is a comment
+```
+
+Future:
+
+```v
+/*
+multi-line
+comment
+*/
+```
+
+---
+
+# Example Program
+
+```v
+main() {
+
+    name := ask("Enter Name: ")
+
+    age := 18
+
+    if(age >= 18) {
+
+        say("Adult")
+
+    }
+    else {
+
+        say("Minor")
+
+    }
+
+    repeat(3) {
+
+        say(name)
+
+    }
+
+}
+```
+
+---
+
+# Future Features
+
+## Arrays
+
+```v
+nums := [1,2,3]
+```
+
+## Objects
+
+```v
+student := {
+    name: "Vara",
+    age: 18
+}
+```
+
+## Modules
+
+```v
+import math
+```
+
+## File IO
+
+```v
+read("data.txt")
+```
+
+## Classes
+
+```v
+class Student {
+
+}
+```
+
+## Compiler
+
+```text
+Source
+→ Lexer
+→ Parser
+→ AST
+→ Bytecode
+→ VM
+```
